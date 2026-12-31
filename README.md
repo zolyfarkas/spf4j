@@ -3,7 +3,7 @@ spf4j
 
 Simple performance framework for java
 
-Available on [![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.spf4j/spf4j-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.spf4j/spf4j-core/)
+Available on [![Maven Central](https://img.shields.io/maven-central/v/org.spf4j/spf4j-core)](https://central.sonatype.com/artifact/org.spf4j/spf4j-core)
 
 Join the discussion on Gitter: [![Gitter chat](https://badges.gitter.im/zolyfarkas/spf4j.png)](https://gitter.im/spf4j/Lobby)
 
